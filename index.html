@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MODUL — Онлайн-школа дизайна и разработки</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a href="index.html" class="logo"><span class="logo__dot"></span>MODUL</a>
+      <ul class="nav__links">
+        <li><a href="index.html" class="is-active">Главная</a></li>
+        <li><a href="courses.html">Курсы</a></li>
+        <li><a href="simulator.html">Тренажёр</a></li>
+        <li><a href="mentors.html">Менторы</a></li>
+        <li><a href="projects.html">Кейсы</a></li>
+        <li><a href="pricing.html">Тарифы</a></li>
+      </ul>
+      <a href="pricing.html#enroll" class="btn btn--primary btn--sm magnetic">Начать бесплатно</a>
+      <button type="button" class="burger" id="burgerBtn" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <div class="mob-drawer" id="mobDrawer">
+    <a href="index.html">Главная</a>
+    <a href="courses.html">Курсы</a>
+    <a href="simulator.html">Тренажёр</a>
+    <a href="mentors.html">Менторы</a>
+    <a href="projects.html">Кейсы</a>
+    <a href="pricing.html">Тарифы</a>
+  </div>
+
+  <main>
+    <section class="bento-hero">
+      <div class="container bento-hero__grid">
+        <div class="bento-main reveal">
+          <div>
+            <span class="eyebrow">ПОТОК #14 · СТАРТ 1 ДЕКАБРЯ</span>
+            <h1 class="page-title">Цифровые профессии через практику и код-ревью</h1>
+            <p class="lead" style="margin-top: 18px;">
+              6 разделов полноценной платформы: каталог курсов, встроенный тренажёр, профили наставников, портфолио выпускников и калькулятор тарифов.
+            </p>
+          </div>
+          <div class="bento-main__actions">
+            <a href="courses.html" class="btn btn--primary magnetic">Выбрать курс →</a>
+            <a href="simulator.html" class="btn btn--outline magnetic">Пройти тренажёр</a>
+          </div>
+        </div>
+
+        <div class="bento-side">
+          <div class="bento-tile bento-tile--dark reveal">
+            <span class="eyebrow" style="color: #A5B4FC;">ИНТЕРАКТИВНЫЙ ФОРМАТ</span>
+            <pre style="font-family: var(--font-mono); font-size: 0.85rem; line-height: 1.65; color: #E2E8F0; overflow-x: auto;"><code>const learning = {
+  practice: "80% кода и макетов",
+  reviews: "Разбор от Senior-ментора",
+  result: "4 проекта в портфолио"
+};</code></pre>
+          </div>
+
+          <a href="mentors.html" class="bento-tile reveal">
+            <div class="bento-tile__num">4 200+</div>
+            <p style="font-size: 0.9rem; color: var(--muted);">выпускников уже работают в продуктовых командах</p>
+          </a>
+
+          <a href="projects.html" class="bento-tile bento-tile--photo reveal">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Команда студентов MODUL" data-fallback="Кейсы студентов" />
+            <span>Смотреть работы →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 20px;">
+      <div class="container">
+        <span class="eyebrow reveal">Разделы платформы</span>
+        <h2 class="section-title reveal" style="margin-bottom: 32px;">Исследуйте школу изнутри</h2>
+
+        <div class="grid-3">
+          <a href="courses.html" class="card reveal">
+            <div class="card__body">
+              <div class="card__meta"><span>01 / ПРОГРАММЫ</span><span>6 курсов</span></div>
+              <h3 class="card__title">Каталог направлений</h3>
+              <p class="card__desc">Frontend, UI/UX-дизайн, Python, Моушн и Product-менеджмент с фильтрацией по уровню.</p>
+              <div class="card__foot"><span>Перейти в каталог</span><span>→</span></div>
+            </div>
+          </a>
+
+          <a href="simulator.html" class="card reveal">
+            <div class="card__body">
+              <div class="card__meta"><span>02 / ПРАКТИКА</span><span>3 задания</span></div>
+              <h3 class="card__title">Онлайн-тренажёр</h3>
+              <p class="card__desc">Проверьте свои знания в CSS, JavaScript и Motion прямо в браузере с подсказками.</p>
+              <div class="card__foot"><span>Запустить тест</span><span>→</span></div>
+            </div>
+          </a>
+
+          <a href="projects.html" class="card reveal">
+            <div class="card__body">
+              <div class="card__meta"><span>03 / ПОРТФОЛИО</span><span>6 кейсов</span></div>
+              <h3 class="card__title">Работы выпускников</h3>
+              <p class="card__desc">Реальные сайты, интерфейсы и веб-сервисы с разбором стека и оценкой менторов.</p>
+              <div class="card__foot"><span>Открыть кейсы</span><span>→</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="index.html" class="logo"><span class="logo__dot"></span>MODUL</a>
+      <div class="footer__links">
+        <a href="courses.html">Курсы</a>
+        <a href="simulator.html">Тренажёр</a>
+        <a href="mentors.html">Менторы</a>
+        <a href="projects.html">Кейсы</a>
+        <a href="pricing.html">Тарифы</a>
+      </div>
+      <span>&copy; 2026 MODUL School</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

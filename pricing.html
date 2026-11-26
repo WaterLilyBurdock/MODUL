@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тарифы и запись — MODUL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo__dot"></span>MODUL</a>
+      <ul class="nav__links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="courses.html">Курсы</a></li>
+        <li><a href="simulator.html">Тренажёр</a></li>
+        <li><a href="mentors.html">Менторы</a></li>
+        <li><a href="projects.html">Кейсы</a></li>
+        <li><a href="pricing.html" class="is-active">Тарифы</a></li>
+      </ul>
+      <a href="#enroll" class="btn btn--primary btn--sm magnetic">Начать бесплатно</a>
+      <button type="button" class="burger" id="burgerBtn" aria-label="Меню"><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <div class="mob-drawer" id="mobDrawer">
+    <a href="index.html">Главная</a>
+    <a href="courses.html">Курсы</a>
+    <a href="simulator.html">Тренажёр</a>
+    <a href="mentors.html">Менторы</a>
+    <a href="projects.html">Кейсы</a>
+    <a href="pricing.html">Тарифы</a>
+  </div>
+
+  <main>
+    <section class="sub-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Стоимость и условия</span>
+        <h1 class="page-title reveal">Тарифы обучения</h1>
+        <p class="lead reveal">Переключайте формат оплаты и используйте промокод <code style="font-family: var(--font-mono); color: var(--accent);">MODUL10</code> для дополнительной скидки 10%.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="billing-bar reveal">
+          <div class="pills">
+            <button type="button" class="pill is-active" data-billing="full">Полная оплата</button>
+            <button type="button" class="pill" data-billing="split">Рассрочка 12 мес.</button>
+          </div>
+          <div class="promo-box">
+            <input type="text" id="promoInput" placeholder="Промокод MODUL10" />
+            <button type="button" class="btn btn--outline btn--sm" id="promoApply">Применить</button>
+          </div>
+        </div>
+        <p id="promoMsg" style="margin: -20px 0 24px; font-size: 0.88rem; font-weight: 600;"></p>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card__body">
+              <div class="card__meta"><span>БАЗОВЫЙ</span><span>Без ментора</span></div>
+              <div style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700;" data-full="42000" data-split="3900">42 000 ₽</div>
+              <p class="card__desc">Самостоятельное обучение на платформе и автопроверка заданий.</p>
+              <div class="card__foot"><a href="#enroll" style="color: var(--accent);">Записаться →</a></div>
+            </div>
+          </article>
+
+          <article class="card reveal" style="border-color: var(--accent);">
+            <div class="card__body">
+              <div class="card__meta"><span>С МЕНТОРОМ</span><span>Рекомендуем</span></div>
+              <div style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700; color: var(--accent);" data-full="68000" data-split="6200">68 000 ₽</div>
+              <p class="card__desc">Еженедельные код-ревью от сеньора, созвоны и карьерный трек.</p>
+              <div class="card__foot"><a href="#enroll" style="color: var(--accent);">Записаться →</a></div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__body">
+              <div class="card__meta"><span>ИНДИВИДУАЛЬНЫЙ</span><span>1-on-1</span></div>
+              <div style="font-family: var(--font-display); font-size: 2.1rem; font-weight: 700;" data-full="115000" data-split="10500">115 000 ₽</div>
+              <p class="card__desc">Личный график и разбор вашего реального коммерческого проекта.</p>
+              <div class="card__foot"><a href="#enroll" style="color: var(--accent);">Записаться →</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="enroll" class="section" style="padding-top: 0;">
+      <div class="container grid-2">
+        <div class="enroll-box reveal">
+          <h3>Заявка на поток #14</h3>
+          <p style="color: var(--muted);">Откроем 2 вводных урока выбранного трека сразу после отправки.</p>
+          <form id="enrollForm">
+            <input type="text" placeholder="Ваше имя" required />
+            <input type="text" placeholder="Telegram или телефон" required />
+            <select>
+              <option>Frontend + TypeScript</option>
+              <option>Продуктовый UI/UX</option>
+              <option>Python &amp; FastAPI</option>
+              <option>Web-Motion &amp; GSAP</option>
+            </select>
+            <button type="submit" class="btn btn--primary magnetic">Получить доступ →</button>
+            <p id="enrollStatus" style="font-size: 0.9rem; font-weight: 600;" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false"><span>Можно ли вернуть деньги, если курс не подойдёт?</span><span>+</span></button>
+            <div class="faq-a"><p>Да, в течение первых 14 дней действует 100% возврат средств без лишних вопросов.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false"><span>Выдаётся ли сертификат и помощь с резюме?</span><span>+</span></button>
+            <div class="faq-a"><p>Да, все выпускники получают именной сертификат и разбор резюме с HR-специалистом.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false"><span>Как проходит проверка домашних работ?</span><span>+</span></button>
+            <div class="faq-a"><p>Встроенные тесты проверяют код мгновенно, а ментор оставляет подробный комментарий в течение 24 часов.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="index.html" class="logo"><span class="logo__dot"></span>MODUL</a>
+      <div class="footer__links">
+        <a href="index.html">Главная</a>
+        <a href="courses.html">Курсы</a>
+        <a href="simulator.html">Тренажёр</a>
+        <a href="mentors.html">Менторы</a>
+        <a href="projects.html">Кейсы</a>
+      </div>
+      <span>&copy; 2026 MODUL School</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
